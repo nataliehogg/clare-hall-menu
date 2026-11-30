@@ -1,1 +1,63 @@
-{}
+{
+  "2026-11-30": {
+    "LUNCH": [
+      "Roasted Balsamic & Tomato Soup PB-GF",
+      "Pork & Fennel Ragout, Lemon Herb Polenta, Salsa Verde - GF",
+      "Roast Bean, Fennel, Lemon Herb Polenta, Salsa Verde - GF, PB",
+      "Roasted Plum & Staranise Crumble, Vanilla Orange Custard - PB, GF"
+    ],
+    "DINNER": [
+      "Roasted Balsamic & Tomato Soup PB-GF",
+      "Pulled Chipotle Chicken Burrito, Mexican Street Slaw",
+      "Pulled Chipotle Seitan Burrito, Mexican Street Slaw - PB",
+      "Roasted Plum & Staranise Crumble, Vanilla Orange Custard - PB, GF"
+    ]
+  },
+  "2026-12-01": {
+    "LUNCH": [
+      "Carrot, Coriander & Lemon Grass Soup - PB",
+      "Somerset Chicken, Mashed Potatoes, Steamed Garden Greens - GF",
+      "Somerset Aubergine & Tempeh, Mashed Potatoes, Steamed Garden Greens - GF, PB",
+      "Chocolate Coconut Squares"
+    ],
+    "DINNER": [
+      "Closed for Christmas Student Formal"
+    ]
+  },
+  "2026-12-02": {
+    "LUNCH": [
+      "Bean & Barley Farm Style Soup - GF, PB",
+      "Roasted Tomato & Garlic Pasta al Tonno, Garlic Bread & Green Salad",
+      "Pasta alla Norma Garlic Bread & Green Salad - PB",
+      "Victoria Sponge"
+    ],
+    "DINNER": [
+      "CLOSED FOR FORMAL HALL"
+    ]
+  },
+  "2026-12-03": {
+    "LUNCH": [
+      "Curried Butternut & Lentil Soup - PB, GF",
+      "Pulled Beef & Pork Chilli, Nachos, Guacamole, Salsa & Sour Cream - MC Gluten",
+      "Pulled Jackfruit Chilli, Nachos, Guacamole, Salsa & Sour Cream - PB Available, MC Gluten",
+      "Malva Pudding, Custard"
+    ],
+    "DINNER": [
+      "Curried Butternut & Lentil Soup - PB, GF",
+      "Paneer Palak, Steamed Rice, Garlic Naan Bread, Mango Chutney & Pickles",
+      "Parippu Curry, Steamed Rice, Garlic Naan Bread, Mango Chutney & Pickles - PB",
+      "Malva Pudding, Custard"
+    ]
+  },
+  "2026-12-04": {
+    "LUNCH": [
+      "Roasted Cauliflower Laksa Soup - PB, GF",
+      "Battered Haddock, Chips, Baked Beans, Mushy Peas, Curry Sauce, Tartare & Lemon",
+      "Battered Banana Blossom, Chips, Baked Beans, Mushy Peas, Curry Sauce, Tartare & Lemon - PB",
+      "Steamed Syurp Pudding, Cream"
+    ],
+    "DINNER": [
+      "Closed for Fellows Christmas Dinner"
+    ]
+  }
+}
