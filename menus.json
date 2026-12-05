@@ -1,13 +1,68 @@
 {
-  "2026-12-04": {
+  "2026-12-07": {
     "LUNCH": [
-      "Roasted Cauliflower Laksa Soup - PB, GF",
-      "Battered Haddock, Chips, Baked Beans, Mushy Peas, Curry Sauce, Tartare & Lemon",
-      "Battered Banana Blossom, Chips, Baked Beans, Mushy Peas, Curry Sauce, Tartare & Lemon - PB",
-      "Steamed Syurp Pudding, Cream"
+      "Creamy Pumpkin & Cinnamon Spiced Soup - PB, GF",
+      "Beef & Lentil Lasagne, Cheesey Garlic Bread, Green Salad & Balsamic Dressing",
+      "Mushroom Lasagne Cheesey Garlic Bread, Green Salad & Balsamic Dressing",
+      "Caramelised White Chocolate & Rum Soaked Fruit Pannacotta"
     ],
     "DINNER": [
-      "Closed for Fellows Christmas Dinner"
+      "Creamy Pumpkin & Cinnamon Spiced Soup - PB, GF",
+      "Chicken, Chorizo & Potato Bake, Steamed Greens",
+      "Plant Based Chicken, Chorizo & Potato Bake, Steamed Greens",
+      "Caramelised White Chocolate & Rum Soaked Fruit Pannacotta"
+    ]
+  },
+  "2026-12-08": {
+    "LUNCH": [
+      "Spiced Red Lentil Cocont Soup - PB, GF",
+      "Harissa Pulled Pork Borek, Savoury Rice & Tomato Salad & Yoghurt",
+      "Spiced Dahl Borek Savoury Rice, Tomato Salad & Yoghurt - PB",
+      "Orange & Chocolate Pudding"
+    ],
+    "DINNER": [
+      "Spiced Red Lentil Cocont Soup - PB, GF",
+      "Sweet & Sour Crispy Tofu, Sesame Noodles, Herb Salad, Crispy Noodles & Chilli - PB",
+      "Sweet & Sour Mushroom, Sesame Noodles, Herb Salad, Crispy Noodles & Chilli - PB",
+      "Orange & Chocolate Pudding"
+    ]
+  },
+  "2026-12-09": {
+    "LUNCH": [
+      "Celeriac & Parsnip Soup - PB, GF",
+      "Chicken & Mushroom Pot Pie, Mashed Potato, Glazed Carrots & Garden Peas",
+      "Cheese, Leek & Chickpea Pie Mashed Potato, Glazed Carrots & Garden Peas - PB",
+      "Chia Tiramisu Pudding Pots"
+    ],
+    "DINNER": [
+      "CLOSED FOR CHRISTMAS FEAST"
+    ]
+  },
+  "2026-12-10": {
+    "LUNCH": [
+      "Braised Cabbage & White Bean Soup - PB, GF",
+      "Seafood Risotto, Caramelised Red Onion & Rocket Salad - GF",
+      "Roasted Butternut & Sage Risotto, Caramelised Red Onion & Rocket Salad - PB, GF",
+      "Cranberry & Apple Crumble, Orange & Ginger Custard - PB, GF",
+      "DINNER - Danish Christmas",
+      "Sødsuppe (Danish Holiday Fruit Soup) - PB, GF",
+      "Flæskesteg med Rødkål, Brunde Kartofler (Roast Pork , Caramelised Potatoes & Braised Red Cabbage) - GF",
+      "Roasted Beetroot Wellington Caramelised Potatoes & Braised Red Cabbage) - PB",
+      "Risalamande - PB, GF"
+    ]
+  },
+  "2026-12-11": {
+    "LUNCH": [
+      "Festive Root Vegetable Soup - PB, GF",
+      "Lemon, Dill Salmon & Prawn Fish Pie, Mashed Potato, Steamed Graden Greens",
+      "Roasted Crown Prince, Butter Bean Pie, Mashed Potato, Steamed Graden Greens - PB",
+      "Millionaires Shortbread"
+    ],
+    "DINNER": [
+      "Festive Root Vegetable Soup - PB, GF",
+      "Halal Butter Chicken Mac N Cheese, Chopped Green Salad",
+      "Plant Based Chicken Chicken Mac N Cheese, Chopped Green Salad - PB",
+      "Millionaires Shortbread"
     ]
   }
 }
