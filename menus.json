@@ -1,16 +1,67 @@
 {
-  "2026-12-11": {
+  "2026-12-14": {
     "LUNCH": [
-      "Festive Root Vegetable Soup - PB, GF",
-      "Lemon, Dill Salmon & Prawn Fish Pie, Mashed Potato, Steamed Graden Greens",
-      "Roasted Crown Prince, Butter Bean Pie, Mashed Potato, Steamed Graden Greens - PB",
-      "Millionaires Shortbread"
+      "Roasted Vegetable & Red Lentil Soup - PB, GF",
+      "Pulled Pork Tacos, Shredded Coriander & Cabbage Slaw, Pineapple & Blackbean Salsa, Lime Mayo Dressing",
+      "Pulled Oyster Mushroom Tacos, shredded Coriander & cabbage Slaw, Pineapple & Blackbean Salsa, Lime Mayo - PB",
+      "Toasted Banana Bread, Coffee Cream"
     ],
     "DINNER": [
-      "Festive Root Vegetable Soup - PB, GF",
-      "Halal Butter Chicken Mac N Cheese, Chopped Green Salad",
-      "Plant Based Chicken Chicken Mac N Cheese, Chopped Green Salad - PB",
-      "Millionaires Shortbread"
+      "Roasted Vegetable & Red Lentil Soup - PB, GF",
+      "Fish Laksa, Noodles, Boiled Egg, Crispy Onions & Coriander Lime Salad",
+      "Smoked Tofu Laksa, Noodles, Boiled Egg, Crispy Onions & Coriander Lime Salad - PB",
+      "Toasted Banana Bread, Coffee Cream"
+    ]
+  },
+  "2026-12-15": {
+    "LUNCH": [
+      "Miso & Sweet Potato Soup - PB, GF",
+      "Jamacian Chicken Stew, Rice & Peas, Roasted Peppers, Spinach & Aubergine - GF",
+      "Jamacian Jackfruit Stew, Rice & Peas, Roasted Peppers, Spinach & Aubergine - PB, GF",
+      "Baked Apples, Cinnamon Spiced Crumble & Vanilla Custard - PB, GF"
+    ],
+    "DINNER": [
+      "Miso & Sweet Potato Soup - PB, GF",
+      "Smokey Beef Natchos, Sour Cream, Chopped Lettuce & Corn Salsa, Pickled Jalapenos, Coriander & Cheddar Cheese - GF",
+      "Smokey Vegetarian Based Natchos, Sour Cream, Chopped Lettuce & Corn Salsa, Pickled Jalapenos, Coriander & Cheddar Cheese - PB, GF",
+      "Baked Apples, Cinnamon Spiced Crumble & Vanilla Custard - PB, GF"
+    ]
+  },
+  "2026-12-16": {
+    "LUNCH": [
+      "Chunky Broccoli & Leek Soup - PB, GF",
+      "Nduja & Pork Koftas, Bulgar Wheat Salad, Pickles, Yoghurt & Pitta Bread",
+      "Celeriac & Chickpea Koftas, Bulgar Wheat Salad, Pickles, Yoghurt & Pitta Bread - PB Available",
+      "Sticky Ginger & Caramel Pudding"
+    ],
+    "DINNER": [
+      "CLOSED FOR FORMAL HALL"
+    ]
+  },
+  "2026-12-17": {
+    "LUNCH": [
+      "Vegetarian Cioppino - PB, GF",
+      "Beef & Butterbean Bouginon, Mashed Potato, Cumin Spiced Carrots - GF",
+      "Mushroom & Butterbean Bouginon, Mashed Potato, Cumin Spiced Carrots - PB, GF",
+      "Sicilian Orange & Chocolate Tiramisu",
+      "DINNER - Italian Christmas",
+      "Vegetarian Cioppino - PB, GF",
+      "Spaghetti Vongole, Fried Calamari, Baked Haddock with Tomato, Capers, Olives & Herbs",
+      "Fried Aubergine, Baked Tofu with Tomato, Capers, Olives & Herbs - PB, GF",
+      "Sicilian Orange & Chocolate Tiramisu"
+    ]
+  },
+  "2026-12-18": {
+    "LUNCH": [
+      "Spiced Pumpkin Soup - PB, GF",
+      "Beer Battered Fish, Chips, Baked Beans, Mushy Peas & Tartar Sauce - GF Available",
+      "Beer Battered Oyster Mushrooms, Chips, Baked Beans, Mushy Peas & Tartar Sauce - PB",
+      "White Chocolate Rosemary & Clementine Cheese cake",
+      "DINNER - Italian Christmas",
+      "Spiced Pumpkin Soup - PB, GF",
+      "Chicken Cassoulet, Mashed Potatoes, Roasted Red Pepper & Broccoli - GF",
+      "Plant Based Chicken Cassoulet, Mashed Potatoes, Roasted Red Pepper & Broccoli - PB",
+      "White Chocolate Rosemary & Clementine Cheese cake"
     ]
   }
 }
