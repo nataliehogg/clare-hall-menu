@@ -1,16 +1,64 @@
 {
   "2026-12-18": {
-    "LUNCH": [
-      "Spiced Pumpkin Soup - PB, GF",
-      "Beer Battered Fish, Chips, Baked Beans, Mushy Peas & Tartar Sauce - GF Available",
-      "Beer Battered Oyster Mushrooms, Chips, Baked Beans, Mushy Peas & Tartar Sauce - PB",
-      "White Chocolate Rosemary & Clementine Cheese cake"
-    ],
     "DINNER": [
       "Spiced Pumpkin Soup - PB, GF",
       "Chicken Cassoulet, Mashed Potatoes, Roasted Red Pepper & Broccoli - GF",
       "Plant Based Chicken Cassoulet, Mashed Potatoes, Roasted Red Pepper & Broccoli - PB",
       "White Chocolate Rosemary & Clementine Cheese cake"
+    ]
+  },
+  "2026-12-21": {
+    "LUNCH": [
+      "Indian Spiced Lentil Potato Soup - PB, GF",
+      "Prawn Pad Thai, Picked Herb Salad, Crunchy Onions & Chili Crisp",
+      "Smoked Tofu Pad Thai, Picked Herb Salad, Crunchy Onions & Chili Crisp - PB",
+      "Chocolate Coconut Squares"
+    ],
+    "DINNER": [
+      "Indian Spiced Lentil Potato Soup - PB, GF",
+      "Chicken Fajitas, Roasted Peppers, Sour Cream & Cheese, Roasted Baby Potatoes & Green Salad",
+      "Plant Based Chicken Fajitas, Roasted Peppers, Sour Cream & Cheddar Cheese, Roasted Baby Potatoes & Green- PB",
+      "Chocolate Coconut Squares"
+    ]
+  },
+  "2026-12-22": {
+    "LUNCH": [
+      "Smokey Kale & Red Pepper Soup - PB, GF",
+      "Pork Pozole, Lime & Coriander Warm Potato Salad, Roasted Peppers & Onions - GF",
+      "Jackfruit Pozole, Lime & Coriander Warm Potato Salad, Roasted Peppers & Onions - PB, GF",
+      "Golden Syrup, Date Pudding"
+    ],
+    "DINNER": [
+      "Smokey Kale & Red Pepper Soup - PB, GF",
+      "Ukbek Plov, Sweet & Tangy Tomato & Red Onion Salad, Chilli Salt, Green Salad",
+      "Plant Based Ukbek Plov, Sweet & Tangy Tomato & Red Onion Salad, Chilli Salt, Green Salad - PB",
+      "Golden Syrup, Date Pudding"
+    ]
+  },
+  "2026-12-23": {
+    "LUNCH": [
+      "Corn Potage - PB, GF",
+      "Pulled Beef, Squash & Canelinni Bean Stew, Steamed Rice, Winter Greens & Pesto - GF",
+      "Squash, Canelinni Bean Stew, Steamed Rice, Winter Greens & Pesto - PB, GF",
+      "Matcha Strawberry Cake",
+      "DINNER - Japenese Christmas!",
+      "Corn Potage - PB, GF",
+      "Fried Chicken, Mashed Potato, Honey Butter Beans & Gravy",
+      "Fried Plant Based Chicken, Mashed Potato, Honey Butter Beans & Gravy",
+      "Matcha Strawberry Cake"
+    ]
+  },
+  "2026-12-24": {
+    "DINNER": [
+      "Closed"
+    ]
+  },
+  "2026-12-25": {
+    "LUNCH": [
+      "Closed"
+    ],
+    "DINNER": [
+      "Closed"
     ]
   }
 }
