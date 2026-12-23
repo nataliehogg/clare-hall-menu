@@ -24,5 +24,75 @@
     "DINNER": [
       "Closed"
     ]
+  },
+  "2027-01-04": {
+    "LUNCH": [
+      "Curried Vegetable Soup - PB, GF",
+      "Beef & Lentil Bolognese, Spaghetti, Green Salad & Garlic Bread",
+      "Lentil & Soya Mince Bolognese, Spaghetti, Green Salad & Garlic Bread - PB",
+      "Chocolate Banana Cake"
+    ],
+    "DINNER": [
+      "Curried Vegetable Soup - PB, GF",
+      "Lemongrass Prawn Smacos, Pickled Gochujang & Daikon Salad",
+      "Lemongrass Aubergine & Chickpea Smacos, Pickled Gochujang & Daikon Salad",
+      "Chocolate Banana Cake"
+    ]
+  },
+  "2027-01-05": {
+    "LUNCH": [
+      "Moroccan Tomato Soup - PB, GF",
+      "Chorizo Shakshuka, Pitta Bread, Hummus & Pickled Onions",
+      "Plant Based Chorizo Shakshuka, Pitta Bread, Hummus & Pickled Onions",
+      "Plum & Ginger Crumble - PB, GF"
+    ],
+    "DINNER": [
+      "Moroccan Tomato Soup - PB, GF",
+      "Pork Pho, Noodles, Steamed Pak Choi, Crunchy Onions & Herb Salad",
+      "Mushroom Pho, Noodles, Steamed Pak Choi, Crunchy Onions & Herb Salad - PB, GF",
+      "Plum & Ginger Crumble - PB, GF"
+    ]
+  },
+  "2027-01-06": {
+    "LUNCH": [
+      "Minestrone Soup - PB",
+      "Roast Chicken, Polenta Crusted Potatoes, Roast Vegetables, Chicken Gravy",
+      "Roast Chickpea & Butternut Seed Roast, Polenta Crusted Potatoes, Glazed Carrots & Peas, Onion Gravy - PB",
+      "Cinnamon Roasted Apple Panna Cotta - PB, GF"
+    ],
+    "DINNER": [
+      "Minestrone Soup - PB",
+      "Beef Chilli, Baked Potato, Sour Cream & Cheddar Cheese, Green Salad",
+      "Bean Chilli, Baked Potato, Sour Cream & Cheddar Cheese, Green Salad",
+      "Cinnamon Roasted Apple Panna Cotta - PB, GF"
+    ]
+  },
+  "2027-01-07": {
+    "LUNCH": [
+      "Broccoli & Cumin Soup - GF, PB",
+      "Sticky Beef Fried Rice, Poached Egg, Crispy Onions & Herb Salad",
+      "Sticky Tofu Fried Rice, Poached Egg, Crispy Onions & Herb Salad - PB Available",
+      "Apricot Crumble Cake, Whipped Cream"
+    ],
+    "DINNER": [
+      "Broccoli & Cumin Soup - GF, PB",
+      "Sweet & Sour Pork Balls Stir Fry Noodles & Prawn Crackers",
+      "Sweet & Sour Mushrooms, Stir Fry Noodles & Crispy Onions",
+      "Apricot Crumble Cake, Whipped Cream"
+    ]
+  },
+  "2027-01-08": {
+    "LUNCH": [
+      "Swede, Coriander & Orange Soup - PB, GF",
+      "Crumbed Fish, Chips, Baked Beans, Mushy Peas, Curry Sauce, Tartare Sauce",
+      "Crumbed Banana Blossom, Chips, Baked Beans, Mushy Peas, Curry Sauce, Tartare Sauce",
+      "Salted Caramel & Banana Cheese Cake"
+    ],
+    "DINNER": [
+      "Swede, Coriander & Orange Soup - PB, GF",
+      "Halal Chicken Biriyani, Popadums, Mixed Pickle & Sprouted Mung Bean Salad",
+      "Vegetarian Biriyani, Popadums, Mixed Pickle & Sprouted Mung Bean Salad",
+      "Salted Caramel & Banana Cheese Cake"
+    ]
   }
 }
